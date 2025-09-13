@@ -1,0 +1,6 @@
+User shall be able to access all the agend through frontend web UI. 
+The web ui shall be design with an initial text input window for each agent. 
+once the user sends his message the text input window will move to the buttome of the windows and the chat text shall be shown on the top of the chat window followed by the agent respons
+create a detailed plan to design the agendt view and connection one by one splitting the agents ui as separate phases. 
+the current DeepResearchProject works in the command line where each agent can envoked separatly and the prompt are hard coded
+The prompt shall be now entered in the ui chat

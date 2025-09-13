@@ -1,0 +1,3 @@
+[submodule "DeepResearchAgent"]
+	path = DeepResearchAgent
+	url = https://github.com/El-Technology/DeepResearchAgent.git
